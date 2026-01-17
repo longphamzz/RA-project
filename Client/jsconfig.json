@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "es6",
+    "module": "esnext",
+    "jsx": "react-jsx",              // Quan trọng: dùng "react-jsx" cho React 17+ (không cần import React)
+    "baseUrl": ".",
+    "allowSyntheticDefaultImports": true,
+    "moduleResolution": "node"
+  },
+  "include": ["src/**/*"],           // Chỉ include thư mục src của bạn
+  "exclude": ["node_modules", "build", "dist"]
+}
